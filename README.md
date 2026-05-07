@@ -2,7 +2,7 @@
 <h3 align="center">A passionate Full Stack Developer</h3>
 <img src="https://res.cloudinary.com/dau1qydx2/image/upload/v1703351180/first_gzvpdd.gif" align="right" width="400"/>
 
-- 💼 I have **1+ year of experience as a MERN Stack Developer** at **Tinydata Technologies Pvt. Ltd.**
+- 💼 I have **2+ year of experience as a MERN Stack Developer** at **Tinydata Technologies Pvt. Ltd.**
 
 - 🌱 I’m currently learning and exploring  **DevOps**, **System Design**, and **Cloud Technologies**
 
